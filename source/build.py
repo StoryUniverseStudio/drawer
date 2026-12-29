@@ -18,6 +18,7 @@ READY_MADE = [   # name, settings, levels
     ('Deep', dict(Height=.26), ALL),
     ('Pencil tray', dict(Width=.62, Height=.065, Depth=.48, Finger_bevel=0., Top_gap=.012, Bottom_gap=.008), ALL),
     ('Scooped', dict(Width=.70, Height=.19, Depth=.46, Finger_bevel=0., Finger_scoop=.022), ALL),
+    ('Grooved', dict(Width=.70, Height=.20, Depth=.42, Finger_bevel=0., Groove_depth=.012), ALL),
 ]
 FILES = [(l, l, lambda n: True) for l in ALL]   # file suffix, level, which ready-made pieces
 

@@ -2,10 +2,10 @@
 
 One adjustable wooden drawer for Blender, with dovetailed corners and a separate front.
 
-![Four drawers: shallow, deep, a wide tray and one with a scooped front](images/preview.jpg)
+![Five drawers: shallow, deep, a wide tray, one with a scooped front and one with grooves](images/preview.jpg)
 
 - **Real dovetails:** separate tails and pins, not painted on, at a number that suits the height
-- **Three kinds of front:** plain, sloped at the top for your fingers, or with a scooped cut-out
+- **Four kinds of front:** plain, sloped at the top for your fingers, with a scooped cut-out, or with hollow grooves
 - **Any size:** from a pencil tray to a chest drawer
 - **Three detail levels:** for 4K close-ups, normal shots and backgrounds
 - **CC0:** free for anything, with no credit needed
@@ -20,6 +20,8 @@ The origin is the bottom middle of the front's face. The drawer runs back along 
 
 ![Close-up of a dovetailed corner](images/close-up.jpg)
 
+![A front with grooves at the top and bottom](images/grooves.jpg)
+
 ## Settings
 
 | Setting | What it does |
@@ -31,6 +33,9 @@ The origin is the bottom middle of the front's face. The drawer runs back along 
 | Bottom gap, Top gap | From the edges of the front to the box |
 | Finger bevel, Bevel height | Slopes the top of the front back, to pull it open by |
 | Finger scoop, Scoop width | Cuts a dip in the top edge |
+| Groove depth, Groove height | Cuts a hollow along the top edge, stopping short of the ends. A depth of 0 leaves it out |
+| Groove margin | From each end of the front to the groove |
+| Bottom groove | Another one along the bottom edge |
 | Edge radius | How rounded the front's edges are |
 | Dovetails | At each corner. 0 chooses for you |
 | Seed | Different grain and wear for each number |
@@ -46,6 +51,7 @@ The origin is the bottom middle of the front's face. The drawer runs back along 
 | Deep | 33 × 26 cm, sloped top | 50 cm |
 | Pencil tray | 62 × 6.5 cm, plain | 48 cm |
 | Scooped | 70 × 19 cm, scooped | 46 cm |
+| Grooved | 70 × 20 cm, grooves top and bottom | 42 cm |
 
 Names, sizes and origins match in every file, so you can swap one level for another.
 
@@ -82,4 +88,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** added grooves that stop short of the ends, and a ready-made Grooved drawer. A scoop now cuts through the wood grain instead of bending it
 - **1.0.0:** first version

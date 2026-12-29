@@ -31,7 +31,7 @@ drawer.update_tag()
 
 ## What to rely on
 
-- **Ready-made objects:** `Shallow`, `Deep`, `Pencil tray`, `Scooped`.
+- **Ready-made objects:** `Shallow`, `Deep`, `Pencil tray`, `Scooped`, `Grooved`.
 - **Origin:** the bottom middle of the front's face. The front faces -Y and the box runs back along +Y.
 - **To open it,** move the object along -Y.
 - **Material slots:** `Front`, `Front end grain`, `Box`, `Box end grain`, `Bottom`. **UVs:** `UVMap`, in metres. **Attributes:** `wear`, on points, 0 to 1.
@@ -40,7 +40,7 @@ drawer.update_tag()
 ## Known traps
 
 - **Objects in the shared files sit in a row,** so set the location after appending.
-- **There's no handle or slide.** [Drawer slide](https://github.com/StoryUniverseStudio/drawer-slide) fits, with Side gap at 13 mm.
+- **There's no handle or slide.** [Drawer slide](https://github.com/StoryUniverseStudio/drawer-slide) and [Ball slide](https://github.com/StoryUniverseStudio/ball-slide) fit, with Side gap at 13 mm.
 - **It's one object,** made of several closed shapes that touch.
 - **Background has no dovetails.**
 

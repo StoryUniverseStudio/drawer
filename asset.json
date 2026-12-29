@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "schema": 1,
+  "name": "drawer",
+  "title": "Drawer",
+  "description": "One adjustable wooden drawer for Blender, with dovetailed corners and a separate front.",
+  "version": "1.0.0",
+  "type": "model",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/drawer",
+  "tags": [
+    "cabinet",
+    "desk",
+    "dovetail",
+    "drawer",
+    "furniture",
+    "modern",
+    "wood",
+    "woodwork"
+  ],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {
+    "tested": "5.3"
+  }
+}

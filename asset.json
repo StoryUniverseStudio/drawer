@@ -1,25 +1,148 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "drawer",
   "title": "Drawer",
   "description": "One adjustable wooden drawer for Blender, with dovetailed corners and a separate front.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/drawer",
-  "tags": [
-    "cabinet",
-    "desk",
-    "dovetail",
-    "drawer",
-    "furniture",
-    "modern",
-    "wood",
-    "woodwork"
-  ],
+  "tags": ["cabinet", "desk", "dovetail", "drawer", "furniture", "modern", "wood", "woodwork"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
+  "blender": {"tested": "5.3"},
+  "presets": [
+    {"id": "shallow", "name": "Shallow", "offer": {"kind": "node_group", "name": "Drawer"}, "settings": {"Seed": 1}},
+    {"id": "deep", "name": "Deep", "offer": {"kind": "node_group", "name": "Drawer"}, "settings": {"Seed": 2, "Height": 0.26}},
+    {
+      "id": "pencil-tray",
+      "name": "Pencil tray",
+      "offer": {"kind": "node_group", "name": "Drawer"},
+      "settings": {"Seed": 3, "Width": 0.62, "Height": 0.065, "Depth": 0.48, "Finger bevel": 0.0, "Top gap": 0.012, "Bottom gap": 0.008}
+    },
+    {
+      "id": "scooped",
+      "name": "Scooped",
+      "offer": {"kind": "node_group", "name": "Drawer"},
+      "settings": {"Seed": 4, "Width": 0.7, "Height": 0.19, "Depth": 0.46, "Finger bevel": 0.0, "Finger scoop": 0.022}
+    },
+    {
+      "id": "grooved",
+      "name": "Grooved",
+      "offer": {"kind": "node_group", "name": "Drawer"},
+      "settings": {"Seed": 5, "Width": 0.7, "Height": 0.2, "Depth": 0.42, "Finger bevel": 0.0, "Groove depth": 0.012}
+    }
+  ],
+  "interface": {
+    "offers": [
+      {
+        "name": "Drawer",
+        "kind": "node_group",
+        "file": "Drawer.blend",
+        "settings": [
+          {
+            "name": "Detail",
+            "type": "choice",
+            "default": "Hero",
+            "choices": ["Hero", "Standard", "Background"],
+            "description": "Hero for close-ups, Standard for a few metres away, Background for filling a scene"
+          },
+          {"name": "Width", "type": "number", "unit": "m", "default": 0.33, "min": 0.06, "max": 2.0, "description": "Of the front"},
+          {"name": "Height", "type": "number", "unit": "m", "default": 0.16, "min": 0.03, "max": 1.0, "description": "Of the front"},
+          {"name": "Depth", "type": "number", "unit": "m", "default": 0.5, "min": 0.08, "max": 1.5, "description": "Over everything"},
+          {"name": "Front thickness", "type": "number", "unit": "m", "default": 0.019, "min": 0.006, "max": 0.06},
+          {
+            "name": "Box thickness",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0125,
+            "min": 0.005,
+            "max": 0.04,
+            "description": "Of the sides and back"
+          },
+          {
+            "name": "Side gap",
+            "type": "number",
+            "unit": "m",
+            "default": 0.013,
+            "min": 0.0,
+            "max": 0.1,
+            "description": "How much narrower the box is than the front, on each side. Leaves room for slides"
+          },
+          {
+            "name": "Bottom gap",
+            "type": "number",
+            "unit": "m",
+            "default": 0.012,
+            "min": 0.0,
+            "max": 0.1,
+            "description": "From the bottom of the front to the box"
+          },
+          {
+            "name": "Top gap",
+            "type": "number",
+            "unit": "m",
+            "default": 0.025,
+            "min": 0.0,
+            "max": 0.5,
+            "description": "From the top of the front to the box"
+          },
+          {
+            "name": "Finger bevel",
+            "type": "number",
+            "unit": "m",
+            "default": 0.012,
+            "min": 0.0,
+            "max": 0.04,
+            "description": "Slopes the top of the front back, to pull it open by. 0 for none"
+          },
+          {"name": "Bevel height", "type": "number", "unit": "m", "default": 0.022, "min": 0.004, "max": 0.1},
+          {
+            "name": "Finger scoop",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 0.06,
+            "description": "Cuts a dip in the top edge. 0 for none"
+          },
+          {"name": "Scoop width", "type": "number", "unit": "m", "default": 0.14, "min": 0.03, "max": 1.0},
+          {"name": "Edge radius", "type": "number", "unit": "m", "default": 0.0025, "min": 0.0003, "max": 0.02},
+          {
+            "name": "Dovetails",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 30,
+            "description": "At each corner. 0 chooses a number to suit the height"
+          },
+          {"name": "Seed", "type": "integer", "default": 1, "min": 0, "max": 100000},
+          {"name": "Edge wear", "type": "number", "unit": "factor", "default": 0.2, "min": 0.0, "max": 1.0},
+          {
+            "name": "Groove depth",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 0.04,
+            "description": "Cuts a hollow along the top edge, stopping short of the ends. 0 for none"
+          },
+          {"name": "Groove height", "type": "number", "unit": "m", "default": 0.02, "min": 0.004, "max": 0.1},
+          {
+            "name": "Groove margin",
+            "type": "number",
+            "unit": "m",
+            "default": 0.038,
+            "min": 0.0,
+            "max": 0.5,
+            "description": "From each end of the front to the groove"
+          },
+          {"name": "Bottom groove", "type": "boolean", "default": true, "description": "Another one along the bottom edge"}
+        ],
+        "slots": ["Front", "Front end grain", "Box", "Box end grain", "Bottom"],
+        "attributes": ["UVMap", "wear"]
+      },
+      {"name": "Drawer", "kind": "object", "file": "Drawer.blend"}
+    ]
   }
 }
